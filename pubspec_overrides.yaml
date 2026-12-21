@@ -1,0 +1,62 @@
+# 将 git 依赖指向 vendor/git_locked 下按原始 pubspec.lock 提交下载的归档快照（相对项目根目录，便于离线构建）。
+dependency_overrides:
+  audio_service:
+    path: vendor/git_locked/bggRGjQaUbCoE--audio_service--9f91eb8d6a/audio_service
+  audio_service_mpris:
+    path: vendor/git_locked/Tobiichi-Origuchi--audio-service-mpris--9a60ad52c7/.
+  audio_session:
+    path: vendor/git_locked/bggRGjQaUbCoE--audio_session--c8c2143c17/.
+  cached_network_image_ce:
+    path: vendor/git_locked/bggRGjQaUbCoE--flutter_cached_network_image_ce--b1597d6d58/cached_network_image
+  cached_network_image_platform_interface_ce:
+    path: vendor/git_locked/bggRGjQaUbCoE--flutter_cached_network_image_ce--b1597d6d58/cached_network_image_platform_interface
+  canvas_danmaku:
+    path: vendor/git_locked/bggRGjQaUbCoE--canvas_danmaku--435063d093/.
+  catcher_2:
+    path: vendor/git_locked/My-Responsitories--catcher_2--0a9f6fd4ee/.
+  chat_bottom_container:
+    path: vendor/git_locked/bggRGjQaUbCoE--flutter_chat_packages--8a04b5fff0/packages/chat_bottom_container
+  extended_nested_scroll_view:
+    path: vendor/git_locked/bggRGjQaUbCoE--extended_nested_scroll_view--d9136d5d85/.
+  flutter_html:
+    path: vendor/git_locked/bggRGjQaUbCoE--flutter_html--e33a789a4d/.
+  flutter_inappwebview_android:
+    path: vendor/git_locked/bggRGjQaUbCoE--flutter_inappwebview--0bfa46dfff/flutter_inappwebview_android
+  flutter_inappwebview_windows:
+    path: vendor/git_locked/bggRGjQaUbCoE--flutter_inappwebview--0bfa46dfff/flutter_inappwebview_windows
+  flutter_smart_dialog:
+    path: vendor/git_locked/bggRGjQaUbCoE--flutter_smart_dialog--2991ccd510/.
+  flutter_sortable_wrap:
+    path: vendor/git_locked/bggRGjQaUbCoE--flutter_sortable_wrap--4c26cbdad3/.
+  font_awesome_flutter:
+    path: vendor/git_locked/bggRGjQaUbCoE--font_awesome_flutter--cf4a19ece5/.
+  get:
+    path: vendor/git_locked/bggRGjQaUbCoE--getx--3e65da893d/.
+  material_design_icons_flutter:
+    path: vendor/git_locked/bggRGjQaUbCoE--material_design_icons_flutter--2bb68d1de3/.
+  media_kit:
+    path: vendor/git_locked/My-Responsitories--media-kit--73771ec381/media_kit
+  media_kit_libs_android_video:
+    path: vendor/git_locked/My-Responsitories--media-kit--73771ec381/libs/android/media_kit_libs_android_video
+  media_kit_libs_ios_video:
+    path: vendor/git_locked/My-Responsitories--media-kit--73771ec381/libs/ios/media_kit_libs_ios_video
+  media_kit_libs_video:
+    path: vendor/git_locked/My-Responsitories--media-kit--73771ec381/libs/universal/media_kit_libs_video
+  media_kit_libs_windows_video:
+    path: vendor/git_locked/My-Responsitories--media-kit--73771ec381/libs/windows/media_kit_libs_windows_video
+  media_kit_native_event_loop:
+    path: vendor/git_locked/My-Responsitories--media-kit--73771ec381/media_kit_native_event_loop
+  media_kit_video:
+    path: vendor/git_locked/bggRGjQaUbCoE--media-kit--85f0a69ea6/media_kit_video
+  native_device_orientation:
+    path: vendor/git_locked/bggRGjQaUbCoE--flutter_native_device_orientation--7be186c79a/.
+  octo_image:
+    path: vendor/git_locked/bggRGjQaUbCoE--octo_image--7847268093/.
+  super_sliver_list:
+    path: vendor/git_locked/bggRGjQaUbCoE--super_sliver_list--71f34fa179/.
+  webdav_client:
+    path: vendor/git_locked/wgh136--webdav_client--2f669c98fb/.
+
+  # 固定到 2.2.1 发布时锁定的版本（与 lib/scripts/material 补丁匹配）
+  material_ui: 1.11.0
+  cupertino_ui: 1.1.6
